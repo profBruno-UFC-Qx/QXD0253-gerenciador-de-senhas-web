@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build & Cache
+.cache/
+.strapi/
+.strapi-updater.json
+build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Note: .tmp/ is intentionally NOT ignored so .tmp/data.db can be committed as requested by the professor.
